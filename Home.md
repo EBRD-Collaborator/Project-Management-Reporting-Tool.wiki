@@ -13,4 +13,6 @@ Second step - storing the data. Tables are stored locally (in Excel tables) and 
 
 Third step - displaying data. Local data from Excel tables can be displayed in BI tools like Tableau Public (implemented). Data from database can be displayed both in BI tools and in custom UI tool (should be implemented). Custom UI can use data directly from database. We do not need business logic to create visualization, so we don't need to implement back-end methods, just realize simple SQL joined queries in corresponding buttons (selecting project, or task, or tag etc.). GraphQL and JavaScript or PHP libraries can be used to develop such solution. As well on UI we can have Refresh/Download button to run Python Script from step 1.
 
-[GitHub repository](https://github.com/EBRD-Collaborator/Project-Management-Reporting-Tool)
+***
+
+* [GitHub repository](https://github.com/EBRD-Collaborator/Project-Management-Reporting-Tool)
